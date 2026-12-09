@@ -1,0 +1,8 @@
+# ==============================================================================
+# Custom User Packages, Local Wheels, and Git Repositories
+# Add any extra pip requirements here; installed when --profile includes "custom"
+# or when "all" is selected.
+# ==============================================================================
+# Examples:
+# git+https://github.com/your-org/your-custom-physics-engine.git
+# ./wheels/custom_cuda_ops-0.1.0-cp311-cp311-linux_x86_64.whl

@@ -1,0 +1,23 @@
+# PDEs, Finite Elements & Meshing
+py-pde>=0.41
+scikit-fem>=10.0
+fipy>=3.4
+meshio>=5.3
+gmsh>=4.13
+
+# Quantum Mechanics, Quantum Computing & Tensor Networks
+qutip>=5.0
+pennylane>=0.38
+qiskit>=1.2
+physics-tenpy>=1.0
+
+# Molecular Dynamics, Atomistic & Astrophysics
+ase>=3.23
+MDAnalysis>=2.7
+astropy>=6.1
+einsteinpy>=0.4
+
+# 3D Scientific Visualization & VTK
+pyvista>=0.44
+vtk>=9.3
+imageio>=2.35

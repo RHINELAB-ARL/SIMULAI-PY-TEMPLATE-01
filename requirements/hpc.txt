@@ -1,0 +1,12 @@
+# Note: cupy-cuda11x / cupy-cuda12x is installed by install_env.sh when CUDA is detected
+numba>=0.60
+cython>=3.0
+joblib>=1.4
+dask[complete]>=2024.8
+distributed>=2024.8
+ray[default]>=2.35
+mpi4py>=4.0
+taichi>=1.7
+h5py>=3.11
+zarr>=2.18
+pyarrow>=17.0

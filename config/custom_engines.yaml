@@ -1,0 +1,38 @@
+# ==============================================================================
+# Custom Compute Engine Registry
+# Register external or local compute engines so adapters.get_adapter("<name>")
+# can dynamically load them at runtime.
+# ==============================================================================
+
+engines:
+  numpy:
+    target: "adapters.numpy_adapter:NumPyAdapter"
+    description: "CPU NumPy/SciPy fallback adapter"
+    default_kwargs:
+      dtype: "float64"
+
+  pytorch:
+    target: "adapters.pytorch_adapter:PyTorchAdapter"
+    description: "PyTorch CPU/CUDA/MPS adapter with autograd and torch.compile"
+    default_kwargs:
+      device: "auto"
+
+  jax:
+    target: "adapters.jax_adapter:JAXAdapter"
+    description: "JAX CPU/GPU/TPU adapter with XLA JIT, grad, and vmap"
+    default_kwargs:
+      enable_x64: true
+
+  cupy:
+    target: "adapters.cupy_adapter:CuPyAdapter"
+    description: "CuPy CUDA GPU array & raw kernel adapter"
+    default_kwargs:
+      device_id: 0
+
+  # Example custom engine entry (uncomment and point to your own module):
+  # my_cuda_solver:
+  #   target: "my_pkg.engine:MyCustomSolverAdapter"
+  #   description: "Custom C++/CUDA PDE & tensor engine"
+  #   default_kwargs:
+  #     precision: "float64"
+  #     threads: 16

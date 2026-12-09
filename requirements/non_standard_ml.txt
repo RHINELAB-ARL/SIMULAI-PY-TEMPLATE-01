@@ -1,0 +1,28 @@
+# Probabilistic, Bayesian & Gaussian Processes
+pymc>=5.16
+arviz>=0.19
+pyro-ppl>=1.9
+numpyro>=0.15
+gpytorch>=1.13
+botorch>=0.12
+
+# Graph, Geometric & Topological ML
+torch-geometric>=2.6
+networkx>=3.3
+ripser>=0.6
+persim>=0.3
+
+# Reinforcement Learning
+gymnasium>=1.0
+stable-baselines3>=2.3
+
+# Physics-Informed ML, Neural ODEs & Operators
+deepxde>=1.12
+torchdiffeq>=0.2.4
+diffrax>=0.6
+neuraloperator>=1.0
+
+# Online/Streaming, Evolutionary & Neuromorphic/Spiking ML
+river>=0.21
+deap>=1.4
+snntorch>=0.9

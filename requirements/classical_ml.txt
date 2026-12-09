@@ -1,0 +1,9 @@
+scikit-learn>=1.5
+xgboost>=2.1
+lightgbm>=4.5
+catboost>=1.2
+statsmodels>=0.14
+imbalanced-learn>=0.12
+optuna>=4.0
+shap>=0.46
+scikit-optimize>=0.10
